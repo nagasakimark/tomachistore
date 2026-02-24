@@ -421,23 +421,109 @@
             padding: 40px;
         }
         
+        /* Mobile-specific components */
+        #mobile-cart-btn {
+            display: none;
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            z-index: 1500;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        #mobile-cart-btn:active { transform: scale(0.9); }
+        
+        #mobile-cart-count {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background: #e74c3c;
+            color: white;
+            font-size: 0.75rem;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: 600;
+        }
+
+        .mobile-close-cart {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 2rem;
+            cursor: pointer;
+            color: var(--primary-color);
+        }
+
         /* Responsive */
         @media (max-width: 1000px) {
-            .main-layout { flex-direction: column; padding: 20px; }
+            .main-layout { flex-direction: column; padding: 20px; gap: 20px; }
+            
+            /* Hide Sidebar by default on mobile */
             .cart-sidebar { 
-                position: fixed; bottom: 0; top: auto; right: 0; left: 0; 
-                width: 100%; height: auto; max-height: 50vh; 
-                z-index: 999; border-left: none; border-top: 1px solid #eee;
-                padding-left: 0;
+                position: fixed; top: 0; right: 0; bottom: 0; left: 0;
+                width: 100%; height: 100%; max-height: none;
+                z-index: 2000; border: none;
+                padding: 0;
+                transform: translateY(110%); /* Move further down to ensure it's hidden */
+                transition: transform 0.3s ease-in-out;
+                background: white;
+                display: flex; /* Ensure flex is active for inner layout */
             }
-            .cart-header { padding: 15px 20px; margin: 0; background: #fff; border-bottom: 1px solid #eee; }
+            
+            .cart-sidebar.open {
+                transform: translateY(0);
+            }
+
+            /* ... rest of existing media query styles ... */
+            .cart-header { 
+                padding: 20px; 
+                background: #fff; 
+                border-bottom: 1px solid #eee; 
+                position: sticky; top: 0;
+            }
+            
             .cart-items { padding: 20px; }
-            .cart-footer { padding: 20px; }
-            .lightbox-content { flex-direction: column; }
+            .cart-footer { padding: 20px; border-top: 1px solid #eee; background: white; }
+            
+            .lightbox-content { flex-direction: column; width: 100%; height: 100%; padding: 20px; border-radius: 0; }
+            .lightbox-img-container { max-height: 40vh; margin-bottom: 20px; }
             .lb-title { text-align: center; font-size: 1.8rem; }
-            .lb-tag { text-align: center; }
-            .lb-price { text-align: center; }
+            .lb-tag, .lb-price { text-align: center; }
+            
+            .grid-container {
+                gap: 20px; 
+                row-gap: 30px;
+                grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            }
+            
             .product-card h3 { font-size: 0.9rem; }
+            
+            header { padding: 1rem; flex-direction: column; gap: 10px; }
+            .brand-logo { height: 60px; }
+            
+            #mobile-cart-btn {
+                display: flex;
+            }
+        }
+        
+        @media (max-width: 1000px) {
+            .mobile-close-cart { display: block; }
+            #cart-count-badge { display: none; } /* Hide the inline badge in header, use mobile button badge */
         }
         
     </style>
@@ -464,25 +550,31 @@
             <!-- Products will be injected here -->
         </div>
     </div>
-
-    <aside class="cart-sidebar">
-        <div class="cart-header">
-            <span>Shopping Bag</span>
-            <span id="cart-count-badge">0</span>
-        </div>
-        <div class="cart-items" id="cart-items-container">
-            <div class="empty-cart-msg">Your bag is empty.</div>
-        </div>
-        <div class="cart-footer">
-            <div class="cart-total">
-                <span>Total</span>
-                <span>$<span id="cart-total">0.00</span></span>
-            </div>
-            <button class="btn btn-checkout" onclick="initiateCheckout()">PROCEED TO CHECKOUT</button>
-            <button class="btn btn-reset" onclick="resetCart()">CLEAR BAG</button>
-        </div>
-    </aside>
 </div>
+
+<!-- Mobile Cart Toggle Button -->
+<button id="mobile-cart-btn" onclick="toggleMobileCart()">
+    🛍️ <span id="mobile-cart-count">0</span>
+</button>
+
+<aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+        <span>Shopping Bag</span>
+        <span id="cart-count-badge">0</span>
+        <button class="mobile-close-cart" onclick="toggleMobileCart()">&times;</button>
+    </div>
+    <div class="cart-items" id="cart-items-container">
+        <div class="empty-cart-msg">Your bag is empty.</div>
+    </div>
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>Total</span>
+            <span>$<span id="cart-total">0.00</span></span>
+        </div>
+        <button class="btn btn-checkout" onclick="initiateCheckout()">PROCEED TO CHECKOUT</button>
+        <button class="btn btn-reset" onclick="resetCart()">CLEAR BAG</button>
+    </div>
+</aside>
 
 <!-- Lightbox -->
 <div class="lightbox" id="lightbox" onclick="if(event.target === this) closeLightbox()">
@@ -544,7 +636,17 @@
         }
     }
 
-    const categories = ["accessories", "dress", "hats", "jacket", "pants", "shirt", "shoes", "shorts", "skirt"];
+    const categories = [
+        { id: "accessories", label: "Accessories" },
+        { id: "dress", label: "Dresses" },
+        { id: "hats", label: "Hats" },
+        { id: "jacket", label: "Jackets" },
+        { id: "pants", label: "Pants" },
+        { id: "shirt", label: "Shirts" },
+        { id: "shoes", label: "Shoes" },
+        { id: "shorts", label: "Shorts" },
+        { id: "skirt", label: "Skirts" }
+    ];
 
     let cartItems = [];
     let currentProduct = null;
@@ -552,16 +654,16 @@
     // Initialize
     function init() {
         const nav = document.getElementById('category-nav');
-        categories.forEach(tag => {
+        categories.forEach(cat => {
             const a = document.createElement('a');
-            a.textContent = tag;
-            a.id = 'nav-' + tag.replace(/[^a-z0-9]/g, '-');
-            a.onclick = (e) => { e.preventDefault(); filterProducts(tag); };
+            a.textContent = cat.label;
+            a.id = 'nav-' + cat.id;
+            a.onclick = (e) => { e.preventDefault(); filterProducts(cat.id); };
             nav.appendChild(a);
         });
         
         // Force first category selection
-        if(categories.length > 0) filterProducts(categories[0]);
+        if(categories.length > 0) filterProducts(categories[0].id);
     }
 
     function renderProducts(list) {
@@ -644,16 +746,19 @@
     function updateCartDisplay() {
         const container = document.getElementById('cart-items-container');
         const badge = document.getElementById('cart-count-badge');
+        const mobileBadge = document.getElementById('mobile-cart-count');
         const totalEl = document.getElementById('cart-total');
         
-        badge.textContent = cartItems.length;
+        const count = cartItems.length;
+        badge.textContent = count;
+        if(mobileBadge) mobileBadge.textContent = count;
         
         const total = cartItems.reduce((sum, item) => sum + item.price, 0);
         totalEl.textContent = total.toFixed(2);
         
         container.innerHTML = '';
         
-        if (cartItems.length === 0) {
+        if (count === 0) {
             container.innerHTML = '<div class="empty-cart-msg">Your bag is empty.</div>';
             return;
         }
@@ -739,6 +844,11 @@
         setTimeout(() => {
             lb.style.display = 'none';
         }, 300);
+    }
+    
+    function toggleMobileCart() {
+        const sidebar = document.getElementById('cart-sidebar');
+        sidebar.classList.toggle('open');
     }
 
     window.onload = loadProducts;
