@@ -1,7 +1,7 @@
 [
   {
     "title": "Akatsuki Jacket",
-    "price": 44.0,
+    "price": 44,
     "tags": [
       "jacket"
     ],
@@ -11,7 +11,7 @@
   },
   {
     "title": "Basic Jacket",
-    "price": 15.0,
+    "price": 15,
     "tags": [
       "jacket"
     ],
@@ -21,7 +21,7 @@
   },
   {
     "title": "Basic Jeans",
-    "price": 78.0,
+    "price": 78,
     "tags": [
       "pants"
     ],
@@ -31,7 +31,7 @@
   },
   {
     "title": "Basic Pajama Shirt",
-    "price": 47.0,
+    "price": 47,
     "tags": [
       "shirt"
     ],
@@ -41,7 +41,7 @@
   },
   {
     "title": "Basic Raincoat",
-    "price": 12.0,
+    "price": 12,
     "tags": [
       "jacket"
     ],
@@ -51,7 +51,7 @@
   },
   {
     "title": "Basic Running Shorts",
-    "price": 17.0,
+    "price": 17,
     "tags": [
       "shorts"
     ],
@@ -61,7 +61,7 @@
   },
   {
     "title": "Basic Yukata",
-    "price": 10.0,
+    "price": 10,
     "tags": [
       "shirt"
     ],
@@ -71,7 +71,7 @@
   },
   {
     "title": "Basketball Shorts",
-    "price": 20.0,
+    "price": 20,
     "tags": [
       "shorts"
     ],
@@ -81,7 +81,7 @@
   },
   {
     "title": "Beach T-shirt",
-    "price": 110.0,
+    "price": 110,
     "tags": [
       "shirt"
     ],
@@ -91,7 +91,7 @@
   },
   {
     "title": "Beautiful Yukata",
-    "price": 120.0,
+    "price": 120,
     "tags": [
       "shirt"
     ],
@@ -101,7 +101,7 @@
   },
   {
     "title": "Blue Snow Pants",
-    "price": 99.0,
+    "price": 99,
     "tags": [
       "pants"
     ],
@@ -111,7 +111,7 @@
   },
   {
     "title": "cardboard skirt",
-    "price": 4.0,
+    "price": 4,
     "tags": [
       "skirt"
     ],
@@ -121,7 +121,7 @@
   },
   {
     "title": "Cargo Pants",
-    "price": 60.0,
+    "price": 60,
     "tags": [
       "pants"
     ],
@@ -131,7 +131,7 @@
   },
   {
     "title": "Cargo Shorts",
-    "price": 50.0,
+    "price": 50,
     "tags": [
       "shorts"
     ],
@@ -141,7 +141,7 @@
   },
   {
     "title": "Casual Bomber Jacket",
-    "price": 60.0,
+    "price": 60,
     "tags": [
       "jacket"
     ],
@@ -151,7 +151,7 @@
   },
   {
     "title": "Checker Pants",
-    "price": 88.0,
+    "price": 88,
     "tags": [
       "pants"
     ],
@@ -161,7 +161,7 @@
   },
   {
     "title": "Checkered Blouse",
-    "price": 56.0,
+    "price": 56,
     "tags": [
       "shirt"
     ],
@@ -171,7 +171,7 @@
   },
   {
     "title": "Chef Pants",
-    "price": 20.0,
+    "price": 20,
     "tags": [
       "pants"
     ],
@@ -181,7 +181,7 @@
   },
   {
     "title": "Christmas Pajamas",
-    "price": 12.0,
+    "price": 12,
     "tags": [
       "pants"
     ],
@@ -191,7 +191,7 @@
   },
   {
     "title": "Classic Overcoat",
-    "price": 300.0,
+    "price": 300,
     "tags": [
       "jacket"
     ],
@@ -201,7 +201,7 @@
   },
   {
     "title": "Colorful Flower Shirt",
-    "price": 90.0,
+    "price": 90,
     "tags": [
       "shirt"
     ],
@@ -211,7 +211,7 @@
   },
   {
     "title": "Cool Sweats",
-    "price": 300.0,
+    "price": 300,
     "tags": [
       "pants"
     ],
@@ -221,7 +221,7 @@
   },
   {
     "title": "Cozy Coat",
-    "price": 37.0,
+    "price": 37,
     "tags": [
       "jacket"
     ],
@@ -231,7 +231,7 @@
   },
   {
     "title": "Cute Winter Coat",
-    "price": 277.0,
+    "price": 277,
     "tags": [
       "jacket"
     ],
@@ -241,7 +241,7 @@
   },
   {
     "title": "Dark Yukata",
-    "price": 60.0,
+    "price": 60,
     "tags": [
       "shirt"
     ],
@@ -251,7 +251,7 @@
   },
   {
     "title": "Denim Jacket",
-    "price": 40.0,
+    "price": 40,
     "tags": [
       "jacket"
     ],
@@ -261,7 +261,7 @@
   },
   {
     "title": "Ducky Pajama Pants",
-    "price": 80.0,
+    "price": 80,
     "tags": [
       "pants"
     ],
@@ -271,7 +271,7 @@
   },
   {
     "title": "Flower Shirt",
-    "price": 49.0,
+    "price": 49,
     "tags": [
       "shirt"
     ],
@@ -281,7 +281,7 @@
   },
   {
     "title": "Fur Coat",
-    "price": 444.0,
+    "price": 444,
     "tags": [
       "jacket"
     ],
@@ -291,7 +291,7 @@
   },
   {
     "title": "Fuzzy Outdoor Jacket",
-    "price": 220.0,
+    "price": 220,
     "tags": [
       "jacket"
     ],
@@ -301,7 +301,7 @@
   },
   {
     "title": "Heart Shirt",
-    "price": 22.0,
+    "price": 22,
     "tags": [
       "shirt"
     ],
@@ -311,7 +311,7 @@
   },
   {
     "title": "Large Leather Jacket",
-    "price": 350.0,
+    "price": 350,
     "tags": [
       "jacket"
     ],
@@ -321,7 +321,7 @@
   },
   {
     "title": "Linen Skirt",
-    "price": 92.0,
+    "price": 92,
     "tags": [
       "skirt"
     ],
@@ -331,7 +331,7 @@
   },
   {
     "title": "Marbled Coat",
-    "price": 999.0,
+    "price": 999,
     "tags": [
       "jacket"
     ],
@@ -341,7 +341,7 @@
   },
   {
     "title": "Modern Overcoat",
-    "price": 350.0,
+    "price": 350,
     "tags": [
       "jacket"
     ],
@@ -351,7 +351,7 @@
   },
   {
     "title": "Mrs. Green Apple Shirt",
-    "price": 55.0,
+    "price": 55,
     "tags": [
       "shirt"
     ],
@@ -361,7 +361,7 @@
   },
   {
     "title": "One Piece Jacket",
-    "price": 100.0,
+    "price": 100,
     "tags": [
       "jacket"
     ],
@@ -371,7 +371,7 @@
   },
   {
     "title": "Orange Blouse",
-    "price": 78.0,
+    "price": 78,
     "tags": [
       "shirt"
     ],
@@ -381,7 +381,7 @@
   },
   {
     "title": "Outdoors Jacket",
-    "price": 73.0,
+    "price": 73,
     "tags": [
       "jacket"
     ],
@@ -391,7 +391,7 @@
   },
   {
     "title": "Pink Snow Pants",
-    "price": 222.0,
+    "price": 222,
     "tags": [
       "pants"
     ],
@@ -401,7 +401,7 @@
   },
   {
     "title": "Plaid Pants",
-    "price": 33.0,
+    "price": 33,
     "tags": [
       "pants"
     ],
@@ -411,7 +411,7 @@
   },
   {
     "title": "Plain Blouse",
-    "price": 600.0,
+    "price": 600,
     "tags": [
       "shirt"
     ],
@@ -421,7 +421,7 @@
   },
   {
     "title": "Plain Blue T-Shirt",
-    "price": 9.0,
+    "price": 9,
     "tags": [
       "shirt"
     ],
@@ -431,7 +431,7 @@
   },
   {
     "title": "Plain Dress Shirt",
-    "price": 34.0,
+    "price": 34,
     "tags": [
       "shirt"
     ],
@@ -441,7 +441,7 @@
   },
   {
     "title": "Plain Overcoat",
-    "price": 200.0,
+    "price": 200,
     "tags": [
       "jacket"
     ],
@@ -451,7 +451,7 @@
   },
   {
     "title": "Plain Slacks",
-    "price": 90.0,
+    "price": 90,
     "tags": [
       "pants"
     ],
@@ -461,7 +461,7 @@
   },
   {
     "title": "Plain Sweats",
-    "price": 23.0,
+    "price": 23,
     "tags": [
       "pants"
     ],
@@ -471,7 +471,7 @@
   },
   {
     "title": "Plain Sweatshirt",
-    "price": 15.0,
+    "price": 15,
     "tags": [
       "shirt"
     ],
@@ -481,7 +481,7 @@
   },
   {
     "title": "Polka Dot Dress",
-    "price": 200.0,
+    "price": 200,
     "tags": [
       "dress"
     ],
@@ -491,7 +491,7 @@
   },
   {
     "title": "Princess dress",
-    "price": 800.0,
+    "price": 800,
     "tags": [
       "dress"
     ],
@@ -501,7 +501,7 @@
   },
   {
     "title": "Red Flare Skirt",
-    "price": 49.0,
+    "price": 49,
     "tags": [
       "skirt"
     ],
@@ -511,7 +511,7 @@
   },
   {
     "title": "Red Overcoat",
-    "price": 78.0,
+    "price": 78,
     "tags": [
       "jacket"
     ],
@@ -521,7 +521,7 @@
   },
   {
     "title": "Red Snow Pants",
-    "price": 9.0,
+    "price": 9,
     "tags": [
       "pants"
     ],
@@ -531,7 +531,7 @@
   },
   {
     "title": "Ruffled Blouse",
-    "price": 145.0,
+    "price": 145,
     "tags": [
       "shirt"
     ],
@@ -541,7 +541,7 @@
   },
   {
     "title": "Simple Dress",
-    "price": 14.0,
+    "price": 14,
     "tags": [
       "dress"
     ],
@@ -551,7 +551,7 @@
   },
   {
     "title": "Simple Shorts",
-    "price": 10.0,
+    "price": 10,
     "tags": [
       "shorts"
     ],
@@ -560,18 +560,18 @@
     "filename": "Simple Shorts 72cc1042126b83d5a055812691476b21.md"
   },
   {
-    "title": "Simple Women\u2019s Shirt",
-    "price": 30.0,
+    "title": "Simple Women’s Shirt",
+    "price": 30,
     "tags": [
       "shirt"
     ],
     "image_url": "https://ramyhill.com/wp-content/uploads/2018/12/LB3600_Midblue.jpg",
     "local_image_path": "images/shirt/simple_womens_shirt.jpg",
-    "filename": "Simple Women\u2019s Shirt 53cc1042126b827d834c81ce0b6ac968.md"
+    "filename": "Simple Women’s Shirt 53cc1042126b827d834c81ce0b6ac968.md"
   },
   {
     "title": "Small Leather Jacket",
-    "price": 300.0,
+    "price": 300,
     "tags": [
       "jacket"
     ],
@@ -581,7 +581,7 @@
   },
   {
     "title": "Speedy Shorts",
-    "price": 110.0,
+    "price": 110,
     "tags": [
       "shorts"
     ],
@@ -591,7 +591,7 @@
   },
   {
     "title": "Summer Skirt",
-    "price": 34.0,
+    "price": 34,
     "tags": [
       "skirt"
     ],
@@ -601,7 +601,7 @@
   },
   {
     "title": "Sunrise Coat",
-    "price": 89.0,
+    "price": 89,
     "tags": [
       "jacket"
     ],
@@ -611,7 +611,7 @@
   },
   {
     "title": "Super Mario Pajamas",
-    "price": 29.0,
+    "price": 29,
     "tags": [
       "pants"
     ],
@@ -621,7 +621,7 @@
   },
   {
     "title": "Sweaty Sweats",
-    "price": 2.0,
+    "price": 2,
     "tags": [
       "pants"
     ],
@@ -631,7 +631,7 @@
   },
   {
     "title": "Torn Shorts",
-    "price": 29.0,
+    "price": 29,
     "tags": [
       "shorts"
     ],
@@ -641,7 +641,7 @@
   },
   {
     "title": "Tuxedo T-Shirt",
-    "price": 5.0,
+    "price": 5,
     "tags": [
       "shirt"
     ],
@@ -651,7 +651,7 @@
   },
   {
     "title": "Warm and Fuzzy Jacket",
-    "price": 125.0,
+    "price": 125,
     "tags": [
       "jacket"
     ],
@@ -661,7 +661,7 @@
   },
   {
     "title": "Warm Winter Coat",
-    "price": 150.0,
+    "price": 150,
     "tags": [
       "jacket"
     ],
@@ -671,7 +671,7 @@
   },
   {
     "title": "Warriors Shorts",
-    "price": 90.0,
+    "price": 90,
     "tags": [
       "shorts"
     ],
@@ -681,7 +681,7 @@
   },
   {
     "title": "Winter Coat",
-    "price": 14.0,
+    "price": 14,
     "tags": [
       "jacket"
     ],
@@ -690,28 +690,28 @@
     "filename": "Winter Coat 2b2c1042126b83188522815d3fb09560.md"
   },
   {
-    "title": "Women\u2019s Denim Shirt",
-    "price": 22.0,
+    "title": "Women’s Denim Shirt",
+    "price": 22,
     "tags": [
       "shirt"
     ],
     "image_url": "https://i5.walmartimages.com/seo/NEW-Womens-Denim-Shirt-Ladies-Classic-Fitted-Shirts-Size-8-10-12-14-Blue-Jeans-Dark-Blue-XL_afb9e95e-b04f-43ea-8610-6a804bfcec3c_1.3f3ad0b2ab6e46f04a619161e8997d2b.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
     "local_image_path": "images/shirt/womens_denim_shirt.jpeg",
-    "filename": "Women\u2019s Denim Shirt 1e1c1042126b828099df01f3b6a42edf.md"
+    "filename": "Women’s Denim Shirt 1e1c1042126b828099df01f3b6a42edf.md"
   },
   {
-    "title": "Women\u2019s jeans",
-    "price": 35.0,
+    "title": "Women’s jeans",
+    "price": 35,
     "tags": [
       "pants"
     ],
     "image_url": "https://images.bestsellerclothing.in/data/vero-moda/21-nov-2022/102456003_g6.jpg?width=1080&height=1355&mode=fill&fill=blur&format=auto&dpr=1.2",
     "local_image_path": "images/pants/womens_jeans.jpg",
-    "filename": "Women\u2019s jeans 790c1042126b831bb7d881e4d0e58144.md"
+    "filename": "Women’s jeans 790c1042126b831bb7d881e4d0e58144.md"
   },
   {
     "title": "Classic Sun Glasses",
-    "price": 24.99,
+    "price": 24,
     "tags": [
       "accessories"
     ],
@@ -721,7 +721,7 @@
   },
   {
     "title": "Green Oval Earring",
-    "price": 24.99,
+    "price": 24,
     "tags": [
       "accessories"
     ],
@@ -731,7 +731,7 @@
   },
   {
     "title": "Black & Brown Slipper",
-    "price": 19.99,
+    "price": 19,
     "tags": [
       "shoes"
     ],
@@ -741,7 +741,7 @@
   },
   {
     "title": "Sports Sneakers",
-    "price": 109.99,
+    "price": 109,
     "tags": [
       "shoes"
     ],
@@ -761,7 +761,7 @@
   },
   {
     "title": "Gray Dress",
-    "price": 34.99,
+    "price": 34,
     "tags": [
       "dress"
     ],
@@ -771,7 +771,7 @@
   },
   {
     "title": "White Faux Leather Backpack",
-    "price": 39.99,
+    "price": 39,
     "tags": [
       "accessories"
     ],
@@ -781,7 +781,7 @@
   },
   {
     "title": "Short Sleeve Shirt",
-    "price": 19.99,
+    "price": 19,
     "tags": [
       "shirt"
     ],
@@ -791,7 +791,7 @@
   },
   {
     "title": "Summer Dress",
-    "price": 19.99,
+    "price": 19,
     "tags": [
       "dress"
     ],
@@ -801,7 +801,7 @@
   },
   {
     "title": "Sunglasses",
-    "price": 22.99,
+    "price": 22,
     "tags": [
       "accessories"
     ],
@@ -821,7 +821,7 @@
   },
   {
     "title": "Green Crystal Earring",
-    "price": 29.99,
+    "price": 29,
     "tags": [
       "accessories"
     ],
@@ -831,7 +831,7 @@
   },
   {
     "title": "Calvin Klein Heels",
-    "price": 79.99,
+    "price": 79,
     "tags": [
       "shoes"
     ],
@@ -851,7 +851,7 @@
   },
   {
     "title": "Blue & Black Check Shirt",
-    "price": 29.99,
+    "price": 29,
     "tags": [
       "shirt"
     ],
@@ -861,7 +861,7 @@
   },
   {
     "title": "Blue Frock",
-    "price": 29.99,
+    "price": 29,
     "tags": [
       "dress"
     ],
@@ -871,7 +871,7 @@
   },
   {
     "title": "Short Frock",
-    "price": 24.99,
+    "price": 24,
     "tags": [
       "dress"
     ],
@@ -881,7 +881,7 @@
   },
   {
     "title": "Tropical Earring",
-    "price": 19.99,
+    "price": 19,
     "tags": [
       "accessories"
     ],
@@ -901,7 +901,7 @@
   },
   {
     "title": "Black Women's Gown",
-    "price": 129.99,
+    "price": 129,
     "tags": [
       "dress"
     ],
@@ -921,7 +921,7 @@
   },
   {
     "title": "Prada Women Bag",
-    "price": 599.99,
+    "price": 599,
     "tags": [
       "accessories"
     ],
@@ -941,7 +941,7 @@
   },
   {
     "title": "Tartan Dress",
-    "price": 39.99,
+    "price": 39,
     "tags": [
       "dress"
     ],
@@ -951,7 +951,7 @@
   },
   {
     "title": "Black Sunglasses",
-    "price": 29.99,
+    "price": 29,
     "tags": [
       "accessories"
     ],
@@ -971,7 +971,7 @@
   },
   {
     "title": "Green and Black Glasses",
-    "price": 34.99,
+    "price": 34,
     "tags": [
       "accessories"
     ],
@@ -981,7 +981,7 @@
   },
   {
     "title": "Pampi Shoes",
-    "price": 29.99,
+    "price": 29,
     "tags": [
       "shoes"
     ],
@@ -1001,7 +1001,7 @@
   },
   {
     "title": "Sports Sneakers Off White & Red",
-    "price": 119.99,
+    "price": 119,
     "tags": [
       "shoes"
     ],
@@ -1011,7 +1011,7 @@
   },
   {
     "title": "Golden Shoes",
-    "price": 49.99,
+    "price": 49,
     "tags": [
       "shoes"
     ],
@@ -1021,7 +1021,7 @@
   },
   {
     "title": "Dress Pea",
-    "price": 49.99,
+    "price": 49,
     "tags": [
       "dress"
     ],
@@ -1051,7 +1051,7 @@
   },
   {
     "title": "Nike Baseball Cleats",
-    "price": 79.99,
+    "price": 79,
     "tags": [
       "shoes"
     ],
@@ -1061,7 +1061,7 @@
   },
   {
     "title": "Women's Leather Bag",
-    "price": 129.99,
+    "price": 129,
     "tags": [
       "accessories"
     ],
@@ -1071,7 +1071,7 @@
   },
   {
     "title": "Red Shoes",
-    "price": 34.99,
+    "price": 34,
     "tags": [
       "shoes"
     ],
@@ -1111,7 +1111,7 @@
   },
   {
     "title": "Man Plaid Shirt",
-    "price": 34.99,
+    "price": 34,
     "tags": [
       "shirt"
     ],
@@ -1121,7 +1121,7 @@
   },
   {
     "title": "Blue Handbag",
-    "price": 49.99,
+    "price": 49,
     "tags": [
       "accessories"
     ],
@@ -1141,7 +1141,7 @@
   },
   {
     "title": "Party Glasses",
-    "price": 19.99,
+    "price": 19,
     "tags": [
       "accessories"
     ],
@@ -1151,7 +1151,7 @@
   },
   {
     "title": "Black Handbag",
-    "price": 59.99,
+    "price": 59,
     "tags": [
       "accessories"
     ],
@@ -1161,7 +1161,7 @@
   },
   {
     "title": "Red & Black Suit",
-    "price": 179.99,
+    "price": 179,
     "tags": [
       "dress"
     ],
@@ -1191,7 +1191,7 @@
   },
   {
     "title": "Rider Trainers",
-    "price": 89.99,
+    "price": 89,
     "tags": [
       "shoes"
     ],
@@ -1221,7 +1221,7 @@
   },
   {
     "title": "Men Check Shirt",
-    "price": 27.99,
+    "price": 27,
     "tags": [
       "shirt"
     ],
@@ -1231,7 +1231,7 @@
   },
   {
     "title": "Nike Air Jordan 1 Red And Black",
-    "price": 149.99,
+    "price": 149,
     "tags": [
       "shoes"
     ],

@@ -690,7 +690,7 @@
                 </div>
                 <div class="card-info">
                     <h3>${p.title}</h3>
-                    <div class="price">$${p.price.toFixed(2)}</div>
+                    <div class="price">$${p.price}</div>
                 </div>
             `;
             container.appendChild(card);
@@ -716,7 +716,7 @@
         img.onerror = () => { img.src = 'https://via.placeholder.com/400?text=No+Image'; };
         
         document.getElementById('lb-title').textContent = product.title;
-        document.getElementById('lb-price').textContent = '$' + product.price.toFixed(2);
+        document.getElementById('lb-price').textContent = '$' + product.price;
         document.getElementById('lb-tag').textContent = product.tags[0] || 'Item';
         
         const lb = document.getElementById('lightbox');
@@ -764,7 +764,7 @@
         if(mobileBadge) mobileBadge.textContent = count;
         
         const total = cartItems.reduce((sum, item) => sum + item.price, 0);
-        totalEl.textContent = total.toFixed(2);
+        totalEl.textContent = total;
         
         container.innerHTML = '';
         
@@ -783,7 +783,7 @@
             itemEl.innerHTML = `
                 <div class="cart-item-details">
                     <div class="cart-item-name">${item.title}</div>
-                    <div class="cart-item-price">$${item.price.toFixed(2)}</div>
+                    <div class="cart-item-price">$${item.price}</div>
                 </div>
                 <button class="btn-remove" onclick="removeFromCart(${originalIndex})" title="Remove Item">&times;</button>
             `;
@@ -802,7 +802,7 @@
         document.getElementById('receipt-date').textContent = rDate;
         
         const total = cartItems.reduce((sum, item) => sum + item.price, 0);
-        document.getElementById('receipt-total-display').textContent = '$' + total.toFixed(2);
+        document.getElementById('receipt-total-display').textContent = '$' + total;
         
         const container = document.getElementById('receipt-items');
         container.innerHTML = '';
@@ -819,7 +819,7 @@
             div.className = 'receipt-item';
             div.innerHTML = `
                 <span>${data.count}x ${title}</span>
-                <span>$${(data.price * data.count).toFixed(2)}</span>
+                <span>$${(data.price * data.count)}</span>
             `;
             container.appendChild(div);
         }
