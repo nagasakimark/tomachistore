@@ -1248,5 +1248,45 @@
     "image_url": "https://i.imgur.com/axsyGpD.jpeg",
     "filename": "",
     "local_image_path": "images/new_stock/classic-white-crew-neck-t-shirt.jpeg"
+  },
+  {
+    "title": "Red Beanie",
+    "price": 12,
+    "tags": [
+      "hats"
+    ],
+    "image_url": "",
+    "local_image_path": "images/hats/red_beanie.jpg",
+    "filename": "Beanie"
+  },
+  {
+    "title": "Cowboy Hat",
+    "price": 35,
+    "tags": [
+      "hats"
+    ],
+    "image_url": "",
+    "local_image_path": "images/hats/cowboy_hat.jpg",
+    "filename": "Cowboy Hat"
+  },
+  {
+    "title": "Bucket Hat",
+    "price": 18,
+    "tags": [
+      "hats"
+    ],
+    "image_url": "",
+    "local_image_path": "images/hats/bucket_hat.jpg",
+    "filename": "Bucket Hat"
+  },
+  {
+    "title": "Sun Hat",
+    "price": 24,
+    "tags": [
+      "hats"
+    ],
+    "image_url": "",
+    "local_image_path": "images/hats/sun_hat.jpg",
+    "filename": "Sun Hat"
   }
 ]
